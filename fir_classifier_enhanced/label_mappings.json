@@ -1,0 +1,41 @@
+{
+  "label2id": {
+    "theft": 0,
+    "assault": 1,
+    "cybercrime": 2,
+    "fraud": 3,
+    "drug_offense": 4,
+    "traffic_violation": 5,
+    "domestic_violence": 6,
+    "property_damage": 7,
+    "harassment": 8,
+    "snatching": 9,
+    "other": 10
+  },
+  "id2label": {
+    "0": "theft",
+    "1": "assault",
+    "2": "cybercrime",
+    "3": "fraud",
+    "4": "drug_offense",
+    "5": "traffic_violation",
+    "6": "domestic_violence",
+    "7": "property_damage",
+    "8": "harassment",
+    "9": "snatching",
+    "10": "other"
+  },
+  "crime_types": [
+    "theft",
+    "assault",
+    "cybercrime",
+    "fraud",
+    "drug_offense",
+    "traffic_violation",
+    "domestic_violence",
+    "property_damage",
+    "harassment",
+    "snatching",
+    "other"
+  ]
+}

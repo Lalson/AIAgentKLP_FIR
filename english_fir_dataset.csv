@@ -1,0 +1,31 @@
+text,label
+A person reported that their mobile phone was stolen from their pocket while traveling in a crowded bus.,theft
+The complainant stated that an unknown person snatched their gold chain while they were walking on the street.,theft
+Someone broke into the house and stole jewelry and cash while the family was away.,theft
+"Two individuals were involved in a physical altercation at the local bar, resulting in injuries.",assault
+A group of people attacked the victim with sticks and stones near the railway station.,assault
+A person was beaten up by a gang in the parking lot.,assault
+"A vehicle was caught running a red light at the main intersection, causing an accident.",traffic_violation
+"Driver was arrested for driving under the influence of alcohol, blood alcohol level was 0.15.",traffic_violation
+A vehicle was stopped for speeding at 120 km/h in a 60 km/h zone.,traffic_violation
+"A woman reported domestic violence by her husband, including physical abuse.",domestic_violence
+The victim reported being physically assaulted by their spouse during an argument.,domestic_violence
+A woman filed a complaint against her husband for emotional and physical abuse.,domestic_violence
+The victim received fraudulent emails claiming to be from their bank.,cybercrime
+Someone hacked into the victim's social media account and posted inappropriate content.,cybercrime
+A person's bank account was compromised through online fraud.,cybercrime
+A person was cheated by a fake online seller who took payment but never delivered the promised goods.,fraud
+The complainant was deceived by a fake job offer that required upfront payment.,fraud
+Someone pretended to be a bank official and collected sensitive information.,fraud
+Police found illegal drugs in a vehicle during a routine traffic check.,drug_offense
+A person was caught selling banned substances near the college campus.,drug_offense
+Drugs were found in a package being transported through courier.,drug_offense
+Vandals broke the windows and damaged the exterior of a local shop during the night.,property_damage
+Someone spray-painted graffiti on the walls of the public library building.,property_damage
+A car was vandalized in the parking lot with scratches and dents.,property_damage
+A person reported receiving threatening phone calls from an unknown number.,harassment
+The victim was stalked and harassed by their ex-partner through social media.,harassment
+A woman reported being harassed by her colleague at the workplace.,harassment
+A person reported finding a suspicious package left outside their house with no return address.,other
+The complainant reported noise pollution from a nearby construction site.,other
+A person reported seeing suspicious activity in their neighborhood.,other
