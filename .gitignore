@@ -50,12 +50,17 @@ kerala-police-fir-webapp/.env.production.local
 firebase-debug.log
 firebase-debug.*.log
 
-# Model files (large files)
+# Model files (large files) - exclude from deployment
 *.pkl
 *.h5
 *.model
 *.bin
 *.safetensors
+
+# Exclude large model directories for deployment
+fir_classifier_*/
+*.pt
+*.pth
 
 # Logs
 logs/
@@ -205,3 +210,4 @@ firebase-service-account.json
 # Production environment files
 production.env
 .env.production 
+.vercel
