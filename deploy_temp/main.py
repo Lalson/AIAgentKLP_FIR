@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Kerala Police FIR Classification API - Simplified for Vercel
+Kerala Police FIR Classification API - Lightweight Version
 """
 
 import os
 import logging
 from datetime import datetime
-from typing import Dict, Any, Optional
+from typing import Dict, Any
 import time
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -47,7 +47,6 @@ class FIRInferenceResponse(BaseModel):
 
 def detect_language(text: str) -> str:
     """Simple language detection"""
-    # Simple rule-based language detection
     malayalam_chars = set('അആഇഈഉഊഋഎഏഐഒഓഔകഖഗഘങചഛജഝഞടഠഡഢണതഥദധനപഫബഭമയരലവശഷസഹളഴറ')
     if any(char in malayalam_chars for char in text):
         return "malayalam"
