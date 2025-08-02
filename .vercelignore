@@ -1,0 +1,68 @@
+# Large AI model files
+fir_classifier_*/
+*.bin
+*.safetensors
+*.model
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Node modules (will be installed during build)
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Development files
+.env
+.env.local
+.env.development
+.env.test
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Test files
+test_*.py
+*_test.py
+*.test.js
+*.spec.js
+
+# Large datasets
+*.csv
+*.json
+!package.json
+!vercel.json
+
+# Temporary files
+deploy_temp/
+temp/
+tmp/ 

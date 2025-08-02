@@ -1,0 +1,82 @@
+[
+  {
+    "text": "A person reported that their mobile phone was stolen from their pocket while traveling in a crowded bus from Ernakulam to Thrissur.",
+    "label": "theft"
+  },
+  {
+    "text": "The complainant stated that an unknown person snatched their gold chain while they were walking on the street near the market area.",
+    "label": "theft"
+  },
+  {
+    "text": "Two individuals were involved in a physical altercation at the local bar, resulting in injuries to both parties.",
+    "label": "assault"
+  },
+  {
+    "text": "A group of people attacked the victim with sticks and stones near the railway station, causing severe injuries.",
+    "label": "assault"
+  },
+  {
+    "text": "The victim received fraudulent emails claiming to be from their bank, asking for personal banking details and passwords.",
+    "label": "cybercrime"
+  },
+  {
+    "text": "Someone hacked into the victim's social media account and posted inappropriate content without permission.",
+    "label": "cybercrime"
+  },
+  {
+    "text": "A person was cheated by a fake online seller who took payment but never delivered the promised goods.",
+    "label": "fraud"
+  },
+  {
+    "text": "The complainant was deceived by a fake job offer that required upfront payment for training materials.",
+    "label": "fraud"
+  },
+  {
+    "text": "Police found illegal drugs in a vehicle during a routine traffic check at the highway checkpoint.",
+    "label": "drug_offense"
+  },
+  {
+    "text": "A person was caught selling banned substances near the college campus to students.",
+    "label": "drug_offense"
+  },
+  {
+    "text": "A vehicle was caught running a red light at the main intersection, causing a near-miss accident.",
+    "label": "traffic_violation"
+  },
+  {
+    "text": "The driver was found to be driving under the influence of alcohol during a random breathalyzer test.",
+    "label": "traffic_violation"
+  },
+  {
+    "text": "A woman reported domestic violence by her husband, including physical abuse and threats.",
+    "label": "domestic_violence"
+  },
+  {
+    "text": "The victim reported being physically assaulted by their spouse during an argument at their residence.",
+    "label": "domestic_violence"
+  },
+  {
+    "text": "Vandals broke the windows and damaged the exterior of a local shop during the night.",
+    "label": "property_damage"
+  },
+  {
+    "text": "Someone spray-painted graffiti on the walls of the public library building.",
+    "label": "property_damage"
+  },
+  {
+    "text": "A person reported receiving threatening phone calls and messages from an unknown number repeatedly.",
+    "label": "harassment"
+  },
+  {
+    "text": "The victim was stalked and harassed by their ex-partner through social media and personal visits.",
+    "label": "harassment"
+  },
+  {
+    "text": "A person reported finding a suspicious package left outside their house with no return address.",
+    "label": "other"
+  },
+  {
+    "text": "The complainant reported noise pollution from a nearby construction site operating beyond permitted hours.",
+    "label": "other"
+  }
+] 

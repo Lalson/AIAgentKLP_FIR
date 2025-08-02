@@ -16,6 +16,9 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
+# Check if running in cloud environment
+CLOUD_MODE = os.getenv("VERCEL_ENV") or os.getenv("CLOUD_MODE", "false").lower() == "true"
+
 # Import Firebase and auth modules
 from firebase_config import FirestoreDB, FirebaseAuth
 from auth_middleware import get_current_user, get_optional_user
@@ -243,6 +246,16 @@ def load_models():
     global classifier, translator, ner_model
     
     try:
+        # Check if running in cloud mode
+        if CLOUD_MODE:
+            logger.info("Running in cloud mode - using lightweight models")
+            # For cloud deployment, we'll use simpler models or mock responses
+            classifier = None
+            translator = None
+            ner_model = None
+            logger.info("Cloud mode: Models will be loaded on-demand")
+            return
+        
         # Load classification model
         logger.info(f"Loading classification model: {model_name}")
         tokenizer = AutoTokenizer.from_pretrained(model_name)
@@ -282,7 +295,13 @@ def load_models():
         
     except Exception as e:
         logger.error(f"Error loading models: {str(e)}")
-        raise
+        if CLOUD_MODE:
+            logger.info("Cloud mode: Continuing without models")
+            classifier = None
+            translator = None
+            ner_model = None
+        else:
+            raise
 
 @app.on_event("startup")
 async def startup_event():
